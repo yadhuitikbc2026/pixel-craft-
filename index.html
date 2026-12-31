@@ -1,0 +1,563 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PixelCraft Studio - Creative graphic design, logo design, branding and social media design services.">
+  <title>PixelCraft Studio | Creative Design Agency</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#home" class="logo">PIXEL<span>CRAFT.</span></a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#why-us">Why Us</a>
+        <span id="welcomeUser" class="welcome-user" hidden></span>
+        <button type="button" class="auth-nav-button" data-auth-open="signin">Sign In</button>
+        <button type="button" class="auth-nav-button auth-signup-link" data-auth-open="signup">Sign Up</button>
+        <button type="button" class="auth-nav-button logout-button" id="logoutButton" hidden>Logout</button>
+        <a href="#contact" class="nav-contact">Let's Talk ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">✦ YOUR CREATIVE DESIGN PARTNER</p>
+
+          <h1>
+            We Create<br>
+            <span>Visual Magic.</span><br>
+            You Build Brands.
+          </h1>
+
+          <p class="hero-description">
+            Welcome to PixelCraft Studio. We transform your ideas
+            into creative designs, memorable brands, and powerful
+            digital experiences.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore Our Work ↗</a>
+            <a href="#contact" class="btn btn-outline">Start a Project</a>
+          </div>
+
+          <div class="hero-note">
+            <span class="orange-dot"></span>
+            Creative thinking. Extraordinary design.
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-main-image">
+            <img
+              src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=1100&q=85"
+              alt="Creative design workspace">
+          </div>
+
+          <div class="floating-card floating-top">
+            <span class="floating-icon">✦</span>
+            <div>
+              <strong>Creative Ideas</strong>
+              <small>Designed with passion</small>
+            </div>
+          </div>
+
+          <div class="floating-card floating-bottom">
+            <strong>PIXELCRAFT</strong>
+            <small>DESIGN THAT SPEAKS</small>
+          </div>
+
+          <div class="hero-circle">DESIGN<br>CREATE<br>INSPIRE</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>CREATIVE DESIGN ✦</span>
+        <span>BRAND IDENTITY ✦</span>
+        <span>DIGITAL ART ✦</span>
+        <span>VISUAL STORYTELLING ✦</span>
+        <span>CREATIVE DESIGN ✦</span>
+        <span>BRAND IDENTITY ✦</span>
+        <span>DIGITAL ART ✦</span>
+        <span>VISUAL STORYTELLING ✦</span>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 / ABOUT OUR STUDIO</p>
+            <h2>Creativity With<br><span>Purpose.</span></h2>
+          </div>
+          <p class="heading-description">
+            We believe every brand deserves a design that makes
+            people stop, look, and remember.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <img
+              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+              alt="Creative studio environment">
+            <div class="image-caption">IDEAS INTO REALITY.</div>
+          </div>
+
+          <div class="about-content reveal">
+            <p class="eyebrow">WHO WE ARE</p>
+            <h3>Welcome to PixelCraft Studio.</h3>
+
+            <p>
+              PixelCraft Studio is an online graphic design and
+              digital branding business. We help individuals,
+              creators, startups, and businesses communicate their
+              ideas through beautiful and professional visuals.
+            </p>
+
+            <p>
+              From logo creation to social media graphics, we
+              combine creativity, attention to detail, and modern
+              design to give every project its own identity.
+            </p>
+
+            <a href="#services" class="text-link">Discover Our Services ↗</a>
+
+            <div class="about-stats">
+              <div>
+                <strong>Creative</strong>
+                <small>Ideas & concepts</small>
+              </div>
+              <div>
+                <strong>Modern</strong>
+                <small>Visual solutions</small>
+              </div>
+              <div>
+                <strong>Quality</strong>
+                <small>Design approach</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services-section" id="services">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 / WHAT WE OFFER</p>
+            <h2>Our Creative<br><span>Services.</span></h2>
+          </div>
+
+          <p class="heading-description">
+            Creative design solutions to help your business
+            look professional and stand out.
+          </p>
+        </div>
+
+        <div class="service-grid">
+
+          <!-- Service 01 -->
+          <article class="service-card reveal">
+            <span class="service-number">01</span>
+
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=900&q=85"
+                alt="Logo design"
+                loading="lazy">
+            </div>
+
+            <div class="service-icon">✦</div>
+            <h3>Logo Design</h3>
+            <p>Unique and memorable logos that represent your brand identity.</p>
+            <a href="#contact">Get Started ↗</a>
+          </article>
+
+          <!-- Service 02 -->
+          <article class="service-card reveal">
+            <span class="service-number">02</span>
+
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=900&q=85"
+                alt="Instagram design"
+                loading="lazy">
+            </div>
+
+            <div class="service-icon">▧</div>
+            <h3>Instagram Design</h3>
+            <p>Attractive social media posts, stories, and promotional graphics.</p>
+            <a href="#contact">Get Started ↗</a>
+          </article>
+
+          <!-- Service 03 -->
+          <article class="service-card reveal">
+            <span class="service-number">03</span>
+
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1509223197845-458d87318791?auto=format&fit=crop&w=900&q=85"
+                alt="Poster design"
+                loading="lazy">
+            </div>
+
+            <div class="service-icon">◈</div>
+            <h3>Poster Design</h3>
+            <p>Eye-catching posters for events, advertisements, and promotions.</p>
+            <a href="#contact">Get Started ↗</a>
+          </article>
+
+          <!-- Service 04 -->
+          <article class="service-card reveal">
+            <span class="service-number">04</span>
+
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=900&q=85"
+                alt="YouTube thumbnail design"
+                loading="lazy">
+            </div>
+
+            <div class="service-icon">▶</div>
+            <h3>YouTube Thumbnails</h3>
+            <p>Engaging thumbnails designed to make your videos stand out.</p>
+            <a href="#contact">Get Started ↗</a>
+          </article>
+
+          <!-- Service 05 -->
+          <article class="service-card reveal">
+            <span class="service-number">05</span>
+
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&fit=crop&w=900&q=85"
+                alt="Business card design"
+                loading="lazy">
+            </div>
+
+            <div class="service-icon">▤</div>
+            <h3>Business Cards</h3>
+            <p>Professional business cards that make a strong first impression.</p>
+            <a href="#contact">Get Started ↗</a>
+          </article>
+
+          <!-- Service 06 -->
+          <article class="service-card reveal">
+            <span class="service-number">06</span>
+
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=900&q=85"
+                alt="Invitation card design"
+                loading="lazy">
+            </div>
+
+            <div class="service-icon">♡</div>
+            <h3>Invitation Cards</h3>
+            <p>Creative invitations for celebrations and special occasions.</p>
+            <a href="#contact">Get Started ↗</a>
+          </article>
+
+          <!-- Service 07 -->
+          <article class="service-card reveal">
+            <span class="service-number">07</span>
+
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=85"
+                alt="Brand identity design"
+                loading="lazy">
+            </div>
+
+            <div class="service-icon">◉</div>
+            <h3>Brand Identity</h3>
+            <p>Consistent brand visuals, colours, and creative identity systems.</p>
+            <a href="#contact">Get Started ↗</a>
+          </article>
+
+          <!-- Service 08 -->
+          <article class="service-card reveal">
+            <span class="service-number">08</span>
+
+            <div class="service-image">
+              <img
+                src="https://images.unsplash.com/photo-1634942536790-2537b1f6b2c4?auto=format&fit=crop&w=900&q=85"
+                alt="Custom graphic design"
+                loading="lazy">
+            </div>
+
+            <div class="service-icon">✧</div>
+            <h3>Custom Designs</h3>
+            <p>Personalized design solutions created around your ideas.</p>
+            <a href="#contact">Get Started ↗</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 / CREATIVE SHOWCASE</p>
+            <h2>Selected <span>Projects.</span></h2>
+          </div>
+          <p class="heading-description">
+            Explore our design inspiration and creative portfolio.
+            Replace these samples with your real projects.
+          </p>
+        </div>
+
+        <div class="project-grid">
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1000&q=85" alt="Graphic design project">
+              <span class="project-overlay">01 / BRANDING</span>
+            </div>
+            <div class="project-details">
+              <div>
+                <h3>Brand Identity</h3>
+                <p>Creative brand visuals</p>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=1000&q=85" alt="Colourful digital artwork">
+              <span class="project-overlay">02 / DIGITAL ART</span>
+            </div>
+            <div class="project-details">
+              <div>
+                <h3>Digital Artwork</h3>
+                <p>Colourful creative concepts</p>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1000&q=85" alt="Website and digital design">
+              <span class="project-overlay">03 / DIGITAL DESIGN</span>
+            </div>
+            <div class="project-details">
+              <div>
+                <h3>Digital Experience</h3>
+                <p>Modern visual presentation</p>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1000&q=85" alt="Creative workspace project">
+              <span class="project-overlay">04 / CREATIVE WORK</span>
+            </div>
+            <div class="project-details">
+              <div>
+                <h3>Creative Workspace</h3>
+                <p>Design and presentation</p>
+              </div>
+              <span>↗</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Why choose us -->
+    <section class="section why-section" id="why-us">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 / WHY PIXELCRAFT</p>
+            <h2>Design That<br><span>Makes A Difference.</span></h2>
+          </div>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <span>✦</span>
+            <h3>Original Creativity</h3>
+            <p>We focus on fresh ideas and unique visual concepts.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span>◈</span>
+            <h3>Attention to Detail</h3>
+            <p>Every colour, font, and design element matters.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span>◎</span>
+            <h3>Customer Focus</h3>
+            <p>Your ideas and requirements guide our creative process.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span>↗</span>
+            <h3>Modern Approach</h3>
+            <p>Creative visuals inspired by modern design trends.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonial-section">
+      <div class="container reveal">
+        <p class="eyebrow">05 / OUR PROMISE</p>
+        <h2>Every brand has a story.<br><span>Let's design yours.</span></h2>
+        <p class="testimonial-copy">
+          We are committed to turning your ideas into designs
+          that communicate clearly, look professional, and
+          leave a memorable impression.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <p class="eyebrow">06 / LET'S CONNECT</p>
+          <h2>Have an idea?<br><span>Let's create magic.</span></h2>
+          <p>
+            Tell us about your project. We would love to help
+            bring your creative vision to life.
+          </p>
+
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <input type="text" id="name" placeholder="Your name" required>
+              <input type="email" id="email" placeholder="Your email" required>
+            </div>
+            <select id="service" required>
+              <option value="">Choose a service</option>
+              <option>Logo Design</option>
+              <option>Instagram Post Design</option>
+              <option>Poster Design</option>
+              <option>YouTube Thumbnail</option>
+              <option>Business Card</option>
+              <option>Invitation Card</option>
+              <option>Brand Identity</option>
+              <option>Other / Custom Design</option>
+            </select>
+            <textarea id="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+            <button type="submit" class="btn btn-primary submit-btn">
+              Send Your Enquiry ↗
+            </button>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </form>
+
+          <div class="contact-details">
+            <p>Email: <a href="mailto:your@email.com">your@email.com</a></p>
+            <p>Instagram: <a href="https://instagram.com/" target="_blank" rel="noopener">@pixelcraftstudio</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">PIXEL<span>CRAFT.</span></a>
+      <p>Creative Designs. Powerful Impressions.</p>
+      <p>© <span id="year"></span> PixelCraft Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-top" id="backTop" aria-label="Back to top">↑</a>
+
+  <!-- Sign In / Sign Up dialog -->
+  <div class="auth-modal" id="authModal" aria-hidden="true">
+    <div class="auth-backdrop" data-auth-close></div>
+    <section class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button type="button" class="auth-close" data-auth-close aria-label="Close dialog">×</button>
+      <p class="eyebrow">WELCOME TO PIXELCRAFT</p>
+      <h2 id="authTitle">Sign in to your <span>creative space.</span></h2>
+
+      <div class="auth-tabs" role="tablist" aria-label="Account options">
+        <button type="button" class="auth-tab active" data-auth-tab="signin">Sign In</button>
+        <button type="button" class="auth-tab" data-auth-tab="signup">Sign Up</button>
+      </div>
+
+      <form id="signInForm" class="auth-form">
+        <label for="signInEmail">Email address</label>
+        <input type="email" id="signInEmail" autocomplete="email" placeholder="you@example.com" required>
+
+        <label for="signInPassword">Password</label>
+        <input type="password" id="signInPassword" autocomplete="current-password" placeholder="Enter your password" required>
+
+        <button class="btn btn-primary auth-submit" type="submit">Sign In ↗</button>
+        <p class="auth-status" id="signInStatus" aria-live="polite"></p>
+        <p class="auth-switch-copy">New to PixelCraft? <button type="button" data-auth-tab="signup">Create an account</button></p>
+      </form>
+
+      <form id="signUpForm" class="auth-form" hidden>
+        <label for="signUpName">Your name</label>
+        <input type="text" id="signUpName" autocomplete="name" placeholder="Your name" required>
+
+        <label for="signUpEmail">Email address</label>
+        <input type="email" id="signUpEmail" autocomplete="email" placeholder="you@example.com" required>
+
+        <label for="signUpPassword">Create password</label>
+        <input type="password" id="signUpPassword" autocomplete="new-password" minlength="6" placeholder="At least 6 characters" required>
+
+        <button class="btn btn-primary auth-submit" type="submit">Create Account ↗</button>
+        <p class="auth-status" id="signUpStatus" aria-live="polite"></p>
+        <p class="auth-switch-copy">Already have an account? <button type="button" data-auth-tab="signin">Sign in</button></p>
+      </form>
+
+      <p class="auth-demo-note">Demo only: account details are stored in this browser. Connect a secure backend before using real customer accounts.</p>
+    </section>
+  </div>
+
+</body>
+</html>
