@@ -105,7 +105,7 @@ img {
 }
 
 .nav-contact:hover {
-  background: var(--orange);
+  background: var(rgb(226, 86, 110));
 }
 
 .menu-toggle {
